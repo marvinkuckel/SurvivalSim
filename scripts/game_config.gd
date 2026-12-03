@@ -13,7 +13,7 @@ const WALKABLE := [Tile.EMPTY, Tile.PLANT, Tile.FIELD, Tile.SMALL_ROCK]
 
 # --- Time and survival -------------------------------------------------------
 const MAX_DAYS := 100              # the run ends after this many days
-const MAX_STAT := 100.0            # max food / water of the agent
+const MAX_STAT := 100              # max food / water of the agent
 const IDLE_REST_FACTOR := 1.5      # rest without spending energy: no drain, next day's energy = food * factor
 const MAX_ENERGY := MAX_STAT * IDLE_REST_FACTOR
 const DAILY_DRAIN := 15.0          # food and water lost per day
@@ -34,7 +34,7 @@ const HUT_WATER_PER_DAY := 1       # a supplied hut earns +1 score, otherwise it
 const CROP_RIPE_DAYS := 3          # watered days a crop needs to ripen
 const REWATER_AFTER_HARVEST := true  # true: a regrowing crop needs one new watering; false: watered forever
 const HOE_DISCOUNT := 0.5          # cost factor for HOE_ACTIONS with a hoe
-const STICK_DROP_CHANCE := 0.25    # per tree and day
+const STICK_DROP_CHANCE := 0.05    # per tree and day
 const LOG_YIELD := 3               # wood from a felled tree
 const STONE_PILE_YIELD := 3        # stone from a mined rock
 const SMALL_ROCK_YIELD := 1
